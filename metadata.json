@@ -1,0 +1,6 @@
+{
+  "name": "Little Pairs",
+  "description": "An offline-first, privacy-first memory-matching pairs game for toddlers with built-in animal and emotion illustrations, custom family photo decks, Parent Studio, JSON backup, and printable cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

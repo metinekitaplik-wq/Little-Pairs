@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Ear Tufts -->
+    <path android:fillColor="#7B5AA6" android:strokeColor="#7B5AA6" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M27,38L24,16l22,14z" />
+    <path android:fillColor="#7B5AA6" android:strokeColor="#7B5AA6" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M93,38l3,-22 -22,14z" />
+    <!-- Body -->
+    <path android:fillColor="#8C68BA" android:pathData="M60,24a36,40 0 1,0 0,80a36,40 0 1,0 0,-80z" />
+    <!-- Wings -->
+    <group android:pivotX="24" android:pivotY="74" android:rotation="15">
+        <path android:fillColor="#6C4C96" android:pathData="M24,54a10,20 0 1,0 0,40a10,20 0 1,0 0,-40z" />
+    </group>
+    <group android:pivotX="96" android:pivotY="74" android:rotation="-15">
+        <path android:fillColor="#6C4C96" android:pathData="M96,54a10,20 0 1,0 0,40a10,20 0 1,0 0,-40z" />
+    </group>
+    <!-- Belly -->
+    <path android:fillColor="#EADFFF" android:pathData="M60,63a22,19 0 1,0 0,38a22,19 0 1,0 0,-38z" />
+    <path android:strokeColor="#A687CE" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M51,78c3,3 6,3 9,0M60,78c3,3 6,3 9,0M55,88c3,3 7,3 10,0" />
+    <!-- Eye Disks -->
+    <path android:fillColor="#FFFFFF" android:pathData="M44,33a17,17 0 1,0 0,34a17,17 0 1,0 0,-34z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,33a17,17 0 1,0 0,34a17,17 0 1,0 0,-34z" />
+    <!-- Big Owl Eyes -->
+    <path android:fillColor="#3E2C23" android:pathData="M45,41a9,9 0 1,0 0,18a9,9 0 1,0 0,-18z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,44a3,3 0 1,0 0,6a3,3 0 1,0 0,-6z" />
+    <path android:fillColor="#3E2C23" android:pathData="M75,41a9,9 0 1,0 0,18a9,9 0 1,0 0,-18z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78,44a3,3 0 1,0 0,6a3,3 0 1,0 0,-6z" />
+    <!-- Beak -->
+    <path android:fillColor="#FFB238" android:strokeColor="#E08B12" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M53,58h14l-7,13z" />
+    <!-- Feet -->
+    <path android:strokeColor="#FF9C2A" android:strokeWidth="4" android:strokeLineCap="round" android:pathData="M44,103v5M49,103v6M54,103v5M66,103v5M71,103v6M76,103v5" />
+</vector>

@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Little Pairs</string>
+
+    <!-- Play Screen -->
+    <string name="cd_switch_deck">Switch card deck</string>
+    <string name="cd_shuffle_restart">Shuffle and restart round</string>
+    <string name="cd_parent_gate">Hold for 2 seconds to open Parent Studio</string>
+    <string name="cd_hidden_card">Hidden memory card</string>
+    <string name="cd_play_again">Play again</string>
+    <string name="play_again_label">Play Again</string>
+    <string name="empty_deck_title">%1$s is Empty</string>
+    <string name="empty_deck_subtitle">Hold the lock icon in the top corner for 2 seconds to open Parent Studio and add real photos.</string>
+    <string name="empty_deck_play_animals">Play Animals</string>
+    <string name="hold_for_parents_hint">Hold 2s</string>
+
+    <!-- Parent Studio Header & Tabs -->
+    <string name="parent_studio_title">Parent Studio</string>
+    <string name="parent_studio_subtitle">Offline-first · 100% on-device</string>
+    <string name="cd_close_parent_studio">Close Parent Studio</string>
+    <string name="tab_decks">Decks</string>
+    <string name="tab_play">Play</string>
+    <string name="tab_share_print">Share &amp; Print</string>
+
+    <!-- Decks Tab -->
+    <string name="section_your_decks">Your Decks</string>
+    <string name="action_new_deck">New Deck</string>
+    <string name="placeholder_new_deck">e.g., My Toys, Vehicles, Fruits</string>
+    <string name="action_add">Add</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_delete_deck">Delete deck</string>
+    <string name="cd_delete_card">Delete %1$s</string>
+    <string name="cd_move_up">Move card up</string>
+    <string name="cd_move_down">Move card down</string>
+    <string name="desc_family_deck">Real family photos stay 100% private on this device. No cloud upload.</string>
+    <string name="desc_builtin_deck">Built-in deck — edit labels or add your own photos anytime.</string>
+    <string name="desc_custom_deck">Custom deck — add photos, rename, or export as JSON.</string>
+    <string name="action_add_photos">Add Photos</string>
+    <string name="action_take_photo">Take Photo</string>
+    <string name="processing_photos">Processing…</string>
+    <string name="quick_add_family_prompt">Quick-add family member photo:</string>
+    <string name="section_cards_count">Cards (%1$d)</string>
+    <string name="hint_add_at_least_two">Add at least 2 for a full grid</string>
+    <string name="empty_cards_hint">No cards yet. Tap Add Photos or Take Photo above—each photo is automatically center-cropped to a square and saved privately on your device.</string>
+    <string name="label_card_name">Card label</string>
+    <string name="dialog_delete_deck_title">Delete "%1$s"?</string>
+    <string name="dialog_delete_deck_body">This removes the deck and all its cards from this device.</string>
+    <string name="dialog_rename_deck_title">Rename Deck</string>
+
+    <!-- Play Tab -->
+    <string name="section_grid_size">Grid Size</string>
+    <string name="grid_size_hint">Automatically adapts columns for portrait &amp; landscape screens with zero scrolling.</string>
+    <string name="section_play_mode">Play Mode</string>
+    <string name="mode_classic_title">Classic Pairs</string>
+    <string name="mode_classic_desc">Face-down cards. Tap two to find matching twins.</string>
+    <string name="mode_open_title">Open Pairs</string>
+    <string name="mode_open_desc">Face-up training mode for beginners.</string>
+    <string name="toggle_quick_peek_title">3-Second Quick Peek</string>
+    <string name="toggle_quick_peek_desc">Briefly reveals all cards at round start before flipping down.</string>
+    <string name="toggle_show_labels_title">Show Text Labels</string>
+    <string name="toggle_show_labels_desc">Displays each card\'s name beneath the illustration or photo.</string>
+    <string name="toggle_sound_title">Sound Effects</string>
+    <string name="toggle_sound_desc">Soft wooden taps and gentle ascending marimba chimes.</string>
+    <string name="toggle_voice_title">Voice Readout</string>
+    <string name="toggle_voice_desc">Speaks each card\'s name aloud when flipped or matched.</string>
+    <string name="voice_language_title">Voice Language</string>
+    <string name="voice_language_desc">Used for speech readout and built-in card names.</string>
+
+    <!-- Share & Print Tab -->
+    <string name="section_print_cards">Print Physical Cards</string>
+    <string name="print_cards_desc">Creates a clean A4/Letter printable layout with 2 copies of every card in %1$s and dashed rounded cutting guides for DIY laminated cards.</string>
+    <string name="print_include_backs">Include patterned card-back sheet</string>
+    <string name="action_print_deck">Print Deck (%1$d cards)</string>
+    <string name="section_backup_transfer">Backup &amp; Transfer</string>
+    <string name="backup_transfer_desc">Export any deck (including compressed family photos) to a single .json file and import it on another phone or tablet—no cloud needed.</string>
+    <string name="action_export_json">Export JSON</string>
+    <string name="action_import_json">Import JSON</string>
+    <string name="privacy_footer">All family photos &amp; decks stay 100% private on this device. Zero ads, zero tracking, zero uploads.</string>
+</resources>

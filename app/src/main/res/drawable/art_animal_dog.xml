@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Floppy Ears -->
+    <group android:pivotX="24" android:pivotY="64" android:rotation="14">
+        <path android:fillColor="#8B5A3C" android:pathData="M24,38a14,26 0 1,0 0,52a14,26 0 1,0 0,-52z" />
+    </group>
+    <group android:pivotX="96" android:pivotY="64" android:rotation="-14">
+        <path android:fillColor="#8B5A3C" android:pathData="M96,38a14,26 0 1,0 0,52a14,26 0 1,0 0,-52z" />
+    </group>
+    <!-- Head -->
+    <path android:fillColor="#C68E5E" android:pathData="M60,27a33,33 0 1,0 0,66a33,33 0 1,0 0,-66z" />
+    <!-- Eye Patch -->
+    <path android:fillColor="#8B5A3C" android:pathData="M75,40a13,15 0 1,0 0,30a13,15 0 1,0 0,-30z" />
+    <!-- Muzzle -->
+    <path android:fillColor="#FBE8CF" android:pathData="M60,59a19,15 0 1,0 0,30a19,15 0 1,0 0,-30z" />
+    <!-- Eyes -->
+    <path android:fillColor="#3E2C23" android:pathData="M45,48.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46.8,50.2a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <path android:fillColor="#3E2C23" android:pathData="M75,48.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76.8,50.2a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <!-- Happy Tongue -->
+    <path android:fillColor="#FF7188" android:pathData="M54,81c0,10 12,10 12,0z" />
+    <!-- Nose & Smile -->
+    <path android:fillColor="#3E2C23" android:pathData="M60,62a8,6 0 1,0 0,12a8,6 0 1,0 0,-12z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.65" android:pathData="M58,64.6a2.5,1.4 0 1,0 0,2.8a2.5,1.4 0 1,0 0,-2.8z" />
+    <path android:strokeColor="#3E2C23" android:strokeWidth="3.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M60,74v4M49,78c4,4 7,4 11,0 4,4 7,4 11,0" />
+</vector>

@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Eye bumps -->
+    <path android:fillColor="#63C14A" android:pathData="M38,19a17,17 0 1,0 0,34a17,17 0 1,0 0,-34z" />
+    <path android:fillColor="#63C14A" android:pathData="M82,19a17,17 0 1,0 0,34a17,17 0 1,0 0,-34z" />
+    <!-- Head -->
+    <path android:fillColor="#63C14A" android:pathData="M60,35a42,31 0 1,0 0,62a42,31 0 1,0 0,-62z" />
+    <!-- Lighter Chin -->
+    <path android:fillColor="#B6E896" android:pathData="M60,68a28,13 0 1,0 0,26a28,13 0 1,0 0,-26z" />
+    <!-- Big Bright Eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M38,24.5a11.5,11.5 0 1,0 0,23a11.5,11.5 0 1,0 0,-23z" />
+    <path android:fillColor="#3E2C23" android:pathData="M39,31a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M41.5,32.2a2.3,2.3 0 1,0 0,4.6a2.3,2.3 0 1,0 0,-4.6z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M82,24.5a11.5,11.5 0 1,0 0,23a11.5,11.5 0 1,0 0,-23z" />
+    <path android:fillColor="#3E2C23" android:pathData="M81,31a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M83.5,32.2a2.3,2.3 0 1,0 0,4.6a2.3,2.3 0 1,0 0,-4.6z" />
+    <!-- Cheeks -->
+    <path android:fillColor="#FF94A8" android:fillAlpha="0.7" android:pathData="M30,59a7,7 0 1,0 0,14a7,7 0 1,0 0,-14z" />
+    <path android:fillColor="#FF94A8" android:fillAlpha="0.7" android:pathData="M90,59a7,7 0 1,0 0,14a7,7 0 1,0 0,-14z" />
+    <!-- Nostrils -->
+    <path android:fillColor="#3A7F2A" android:pathData="M53,53.8a2.2,2.2 0 1,0 0,4.4a2.2,2.2 0 1,0 0,-4.4z" />
+    <path android:fillColor="#3A7F2A" android:pathData="M67,53.8a2.2,2.2 0 1,0 0,4.4a2.2,2.2 0 1,0 0,-4.4z" />
+    <!-- Big Happy Smile -->
+    <path android:strokeColor="#2F6A20" android:strokeWidth="4.2" android:strokeLineCap="round" android:pathData="M36,69c12,16 36,16 48,0" />
+</vector>

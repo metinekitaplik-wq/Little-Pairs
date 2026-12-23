@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Hair tuft -->
+    <path android:fillColor="#FFD147" android:strokeColor="#E5A910" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M54,24c1,-6 6,-7 8,-2 3,-4 8,-2 7,4" />
+    <!-- Shoulders -->
+    <path android:fillColor="#FFD44D" android:pathData="M60,76a34,18 0 1,0 0,36a34,18 0 1,0 0,-36z" />
+    <!-- Head -->
+    <path android:fillColor="#FFD44D" android:pathData="M60,24a32,32 0 1,0 0,64a32,32 0 1,0 0,-64z" />
+    <!-- Eyes -->
+    <path android:fillColor="#3E2C23" android:pathData="M46,44.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,46a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <path android:fillColor="#3E2C23" android:pathData="M74,44.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,46a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <!-- Cheeks -->
+    <path android:fillColor="#FF9E82" android:fillAlpha="0.65" android:pathData="M35,56a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+    <path android:fillColor="#FF9E82" android:fillAlpha="0.65" android:pathData="M85,56a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+    <!-- Wide Bill -->
+    <path android:fillColor="#FF8C24" android:pathData="M60,56a18,11 0 1,0 0,22a18,11 0 1,0 0,-22z" />
+    <path android:strokeColor="#C95908" android:strokeWidth="3.2" android:strokeLineCap="round" android:pathData="M44,67c8,5 24,5 32,0" />
+    <path android:fillColor="#C95908" android:pathData="M54,60a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <path android:fillColor="#C95908" android:pathData="M66,60a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <!-- Wings -->
+    <group android:pivotX="29" android:pivotY="92" android:rotation="20">
+        <path android:fillColor="#F5BC22" android:pathData="M29,80a9,12 0 1,0 0,24a9,12 0 1,0 0,-24z" />
+    </group>
+    <group android:pivotX="91" android:pivotY="92" android:rotation="-20">
+        <path android:fillColor="#F5BC22" android:pathData="M91,80a9,12 0 1,0 0,24a9,12 0 1,0 0,-24z" />
+    </group>
+</vector>

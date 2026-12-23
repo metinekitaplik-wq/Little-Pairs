@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Long Ears -->
+    <group android:pivotX="42" android:pivotY="30" android:rotation="-10">
+        <path android:fillColor="#FFFFFF" android:strokeColor="#EED6E0" android:strokeWidth="3" android:pathData="M42,6a12,24 0 1,0 0,48a12,24 0 1,0 0,-48z" />
+        <path android:fillColor="#FFB6C9" android:pathData="M42,15a6.5,16 0 1,0 0,32a6.5,16 0 1,0 0,-32z" />
+    </group>
+    <group android:pivotX="78" android:pivotY="30" android:rotation="10">
+        <path android:fillColor="#FFFFFF" android:strokeColor="#EED6E0" android:strokeWidth="3" android:pathData="M78,6a12,24 0 1,0 0,48a12,24 0 1,0 0,-48z" />
+        <path android:fillColor="#FFB6C9" android:pathData="M78,15a6.5,16 0 1,0 0,32a6.5,16 0 1,0 0,-32z" />
+    </group>
+    <!-- Head -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#EED6E0" android:strokeWidth="3" android:pathData="M60,40a35,30 0 1,0 0,60a35,30 0 1,0 0,-60z" />
+    <!-- Eyes -->
+    <path android:fillColor="#3E2C23" android:pathData="M46,58.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,60a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <path android:fillColor="#3E2C23" android:pathData="M74,58.5a5.5,5.5 0 1,0 0,11a5.5,5.5 0 1,0 0,-11z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,60a2,2 0 1,0 0,4a2,2 0 1,0 0,-4z" />
+    <!-- Cheeks -->
+    <path android:fillColor="#FF9EB6" android:fillAlpha="0.65" android:pathData="M34,69a7,7 0 1,0 0,14a7,7 0 1,0 0,-14z" />
+    <path android:fillColor="#FF9EB6" android:fillAlpha="0.65" android:pathData="M86,69a7,7 0 1,0 0,14a7,7 0 1,0 0,-14z" />
+    <!-- Pink Nose -->
+    <path android:fillColor="#FF7C9C" android:pathData="M60,69.5a6,4.5 0 1,0 0,9a6,4.5 0 1,0 0,-9z" />
+    <!-- Smile & Buck Teeth -->
+    <path android:strokeColor="#3E2C23" android:strokeWidth="3" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M51,82c3,4 6,4 9,0 3,4 6,4 9,0" />
+    <path android:fillColor="#FFFDFD" android:strokeColor="#D9BCC9" android:strokeWidth="1.5" android:pathData="M57.5,83h5c1.4,0 2.5,1.1 2.5,2.5v2c0,1.4 -1.1,2.5 -2.5,2.5h-5c-1.4,0 -2.5,-1.1 -2.5,-2.5v-2c0,-1.4 1.1,-2.5 2.5,-2.5z" />
+    <path android:strokeColor="#D9BCC9" android:strokeWidth="1.5" android:pathData="M60,83v7" />
+</vector>
